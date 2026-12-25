@@ -3,6 +3,7 @@
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Platform](https://img.shields.io/badge/Platform-macOS-lightgrey.svg)](#)
 [![Installer version](https://img.shields.io/badge/Installer-3.1.0-green.svg)](#)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/Bwillou1/HomeAssistant-macOS-Installer)
 
 A community-maintained macOS `.pkg` wrapper that installs Home Assistant Core in a Python virtual environment and runs it with `launchd`. **It is not an official Home Assistant installation method and is not suitable to describe as production-supported.** It does not include Supervisor or add-ons.
 
